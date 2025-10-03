@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+
+    <!-- CSS -->
+    <link href="../styles/technology.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Bellefair&family=Barlow:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <title> Space tourism website</title>
+</head>
+
+<body class="technology">
+
+    <!-- Header -->
+    <header class="pri-header flex">
+        <!-- Logo -->
+        <div>
+            <img src="../assets/shared/logo.svg" alt="space tourism logo" class="logo">
+        </div>
+
+        <!-- Haburger/Close button -->
+        <button class="mobile-toggle" id="mobile-toggle" aria-expanded="false" aria-controls="navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <!-- Nav links -->
+        <nav>
+            <ul class="pri-navigation underline-indicators" data-visible="false" id="pri-navigation">
+                <li><a href="../index.html" class="nav-anc"><span aria-hidden="true">00</span> Home</a></li>
+                <li><a href="../pages/destination.html" class="nav-anc "><span aria-hidden="true">01</span> Destination</a></li>
+                <li><a href="../pages/crew.html" class="nav-anc"><span aria-hidden="true">02</span> Crew</a></li>
+                <li class="active"><a href="../pages/technology.html" class="nav-anc"><span aria-hidden="true">03</span> Technology</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main content -->
+    <main class="grid-container grid-container--technology"> 
+        <h1 class="numbered-title"><span>03</span> Space launch 101</h1>
+
+            <picture>
+                <source media="(min-width:800px)" srcset="../assets/technology/image-launch-vehicle-portrait.jpg">
+                <source media="(min-width:545px)" srcset="../assets/technology/image-launch-vehicle-landscape.jpg">
+                <img src="../assets/technology/image-launch-vehicle-portrait.jpg" alt="spacecraft">
+            </picture>
+            <div class="navigation-btns">
+                <button aria-selected="true">1</button>
+                <button aria-selected="false">2</button>
+                <button aria-selected="false">3</button>
+            </div>
+            <article class="content">
+                <h3>The terminology...</h3>
+                <h2>Launch vehicle</h2>
+                <p>
+                    A launch vehicle or carrier rocket is a rocket-propelled vehicle used to carry a
+                    payload from Earth's surface to space, usually to Earth orbit or beyond. Our
+                    WEB-X carrier rocket is the most powerful in operation. Standing 150 metres tall,
+                    it's quite an awe-inspiring sight on the launch pad!
+                </p>
+            </article>
+
+    </main>
+
+    <script type="module" src="../scripts/script.js"></script>
+</body>
+
+</html>

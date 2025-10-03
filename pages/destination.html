@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+
+    <!-- CSS -->
+    <link href="../styles/destination.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Bellefair&family=Barlow:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <title> Space tourism website</title>
+
+</head>
+
+<body class="destination">
+    <div class="skip">
+        <a href="#main" class="skip-to-content">Skip to content</a>
+    </div>
+
+    <header class="pri-header flex">
+        <div>
+            <img src="../assets/shared/logo.svg" alt="space tourism logo" class="logo">
+        </div>
+
+        <button class="mobile-toggle" id="mobile-toggle" aria-expanded="false" aria-controls="navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <nav>
+            <ul class="pri-navigation underline-indicators" data-visible="false" id="pri-navigation">
+                <li><a href="../index.html" class="nav-anc"><span aria-hidden="true">00</span> Home</a></li>
+                <li class="active"><a href="./pages/destination.html" class="nav-anc "><span
+                            aria-hidden="true">01</span> Destination</a></li>
+                <li><a href="../pages/crew.html" class="nav-anc"><span aria-hidden="true">02</span> Crew</a></li>
+                <li><a href="../pages/technology.html" class="nav-anc"><span aria-hidden="true">03</span> Technology</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="grid-container grid-container--destination">
+
+        <h1 class="numbered-title"><span aria-hidden="true">01</span> Pick your destination</h1>
+
+        <!-- The moon -->
+        <picture id="moon-image">
+            <source srcset="../assets/destination/image-moon.webp" type="image/webp">
+            <img src="../assets/destination/image-moon.png" alt="the moon">
+        </picture>
+
+        <!-- Mars -->
+        <picture hidden id="mars-image">
+            <source srcset="../assets/destination/image-mars.webp" type="image/webp">
+            <img src="../assets/destination/image-mars.png" alt="the planet mars">
+        </picture>
+
+        <!-- Europa -->
+        <picture hidden id="europa-image">
+            <source srcset="../assets/destination/image-europa.webp" type="image/webp">
+            <img src="../assets/destination/image-europa.png" alt="the planet europa">
+        </picture>
+
+        <!-- Titan -->
+        <picture hidden id="titan-image">
+            <source srcset="../assets/destination/image-titan.webp" type="image/webp">
+            <img src="../assets/destination/image-titan.png" alt="the moon titan">
+        </picture>
+
+        <div class="tab-list moons-underline flex" role="tablist">
+            <button aria-selected="true" role="tab" aria-controls="moon-tab" tabindex="0" data-image="moon-image"
+                class="moons active">Moon</button>
+            <button aria-selected="false" role="tab" aria-controls="mars-tab" tabindex="-1" data-image="mars-image"
+                class="moons">Mars</button>
+            <button aria-selected="false" role="tab" aria-controls="europa-tab" tabindex="-1" data-image="europa-image"
+                class="moons">Europa</button>
+            <button aria-selected="false" role="tab" aria-controls="titan-tab" tabindex="-1" data-image="titan-image"
+                class="moons">Titan</button>
+        </div>
+
+        <!-- Moon -->
+        <article class="destination-info" id="moon-tab" role="tabpanel">
+
+            <h2 class="homepage-title">Moon</h2>
+
+            <p class="exp">See our planet as you’ve never seen it before. A perfect relaxing trip away to help
+                regain perspective and come back refreshed. While you’re there, take in some history
+                by visiting the Luna 2 and Apollo 11 landing sites.</p>
+
+            <div class="destination-meta">
+                <div>
+                    <h3>Avg. distance</h3>
+                    <p>384,400 km</p>
+                </div>
+                <div>
+                    <h3>Est. travel time</h3>
+                    <p>3 days</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Mars -->
+        <article hidden class="destination-info" id="mars-tab" role="tabpanel">
+
+            <h2 class="homepage-title">Mars</h2>
+
+            <p class="exp">
+                Don’t forget to pack your hiking boots. You’ll need them to tackle Olympus Mons,
+                the tallest planetary mountain in our solar system. It’s two and a half times
+                the size of Everest!
+            </p>
+
+            <div class="destination-meta">
+                <div>
+                    <h3>Avg. distance</h3>
+                    <p>225 mil. km</p>
+                </div>
+                <div>
+                    <h3>Est. travel time</h3>
+                    <p>9 months</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Europa -->
+        <article hidden class="destination-info" id="europa-tab" role="tabpanel">
+
+            <h2 class="homepage-title">Europa</h2>
+
+            <p class="exp">
+                The smallest of the four Galilean moons orbiting Jupiter, Europa is a
+                winter lover’s dream. With an icy surface, it’s perfect for a bit of
+                ice skating, curling, hockey, or simple relaxation in your snug
+                wintery cabin.
+            </p>
+
+            <div class="destination-meta">
+                <div>
+                    <h3>Avg. distance</h3>
+                    <p>628 mil. km</p>
+                </div>
+                <div>
+                    <h3>Est. travel time</h3>
+                    <p>3 years</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Titan -->
+        <article hidden class="destination-info" id="titan-tab" role="tabpanel">
+
+            <h2 class="homepage-title">Titan</h2>
+
+            <p class="exp">
+                The only moon known to have a dense atmosphere other than Earth, Titan
+                is a home away from home (just a few hundred degrees colder!). As a
+                bonus, you get striking views of the Rings of Saturn.
+            </p>
+
+            <div class="destination-meta">
+                <div>
+                    <h3>Avg. distance</h3>
+                    <p>1.6 bil. km</p>
+                </div>
+                <div>
+                    <h3>Est. travel time</h3>
+                    <p> 7 years</p>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <script src="../scripts/script.js" type="module"></script>
+</body>
+
+</html>

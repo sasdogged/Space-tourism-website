@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Favicon -->
+   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+
+   <!-- CSS -->
+    <link href="style.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Bellefair&family=Barlow:wght@400;700&display=swap"rel="stylesheet">
+
+   <title> Space tourism website</title>
+
+</head>
+<body class="home">
+    <div class="skip">
+        <a href="#main" class="skip-to-content">Skip to content</a>
+    </div>
+
+    <header class="pri-header flex">
+        <div>
+            <img src="./assets/shared/logo.svg" alt="space tourism logo" class="logo">
+        </div>
+
+        <button class="mobile-toggle" id="mobile-toggle" aria-expanded="false" aria-controls="navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <nav>
+            <ul class="pri-navigation underline-indicators" data-visible="false" id="pri-navigation">
+                <li class="active"><a href="index.html" class="nav-anc"><span aria-hidden="true">00</span> Home</a></li>
+                <li><a href="./pages/destination.html" class="nav-anc "><span aria-hidden="true">01</span> Destination</a></li>
+                <li><a href="./pages/crew.html" class="nav-anc"><span aria-hidden="true">02</span> Crew</a></li>
+                <li><a href="./pages/technology.html" class="nav-anc"><span aria-hidden="true">03</span> Technology</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="container">
+        <div class="content"> 
+            <h1 class="homepage-title">So, you want to travel to <span class="d-block">Space</span> </h1>
+            <p class="exp">Let’s face it; if you want to go to space, you might as well genuinely go to
+            outer space and not hover kind of on the edge of it. Well sit back, and relax
+            because we’ll give you a truly out of this world experience!</p>
+        </div>
+
+        <div class="explore-btn-wrapper">
+            <a href="./pages/destination.html" class="large-button">Explore</a>
+        </div>
+    </main>
+
+  <script src="./scripts/script.js" type="module"></script>
+</body>
+</html>

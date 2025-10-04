@@ -190,7 +190,7 @@ article h2{
     font-size: var(--fs-700);
     color: hsl( var(--clr-white) / 1 );
     line-height: 1;
-    padding-block: .6em 0em;
+    padding-block: .6em 1em;
 }
 .crew-info{
     color: hsl( var(--clr-light) );
@@ -242,7 +242,7 @@ article h2{
   place-items: center;
   gap: 2em;
   padding-inline: 1em;
-  padding-block: 1.8em;
+  padding-block: 1.8em 6em;
 }
 
 .grid-container--crew  > picture{

@@ -100,8 +100,6 @@ body{
  }
 }
 
-
-
 .skip{
   display: flex;
   justify-content: center;
@@ -318,6 +316,7 @@ nav{
   text-transform: uppercase;
   font-weight: 400;
   font-family: var(--ff-serif);
+  padding-block-start: .4em;
 }
 .exp{
   color: hsl( var(--clr-light) / 1 );
@@ -354,7 +353,6 @@ nav{
   letter-spacing: 2px;
   color: hsl( var(--clr-light) / 1);
   font-family: var(--ff-sans-cond);
-  /* background-color: hsl( var(--clr-dark) ); */
   border-left: 0;
   border-right: 0;
   border-top: 0;
